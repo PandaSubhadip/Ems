@@ -1,0 +1,10 @@
+@import "tailwindcss";
+/* *{
+    color: #ffff;
+} */
+#Tasklist::-webkit-scrollbar{
+display: none;
+}
+input, textarea {
+  color: #fff; /* text color */
+}
