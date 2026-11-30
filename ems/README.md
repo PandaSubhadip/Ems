@@ -1,12 +1,30 @@
-# React + Vite
+# Employee Task Management App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React application built using the **Context API** and **LocalStorage** for state management and data persistence. 
 
-Currently, two official plugins are available:
+This is a lightweight project focused on core role-based task management features for **Admins** and **Employees**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- **Role-Based Login:** Separate dashboards and access for Admins and Employees.
+- **Admin Dashboard:** Create and assign tasks/work to employees.
+- **Employee Dashboard:** View assigned tasks and accept/update work status.
+- **LocalStorage Persistence:** All tasks and user states are saved locally in the browser.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Demo Login Credentials
+
+Use the following credentials to test the different roles:
+
+### Admin
+- **Email:** `admin@example.com`
+- **Password:** `123`
+
+### Employee
+- **Email:** `e@e.com`
+- **Password:** `123`
+
+## Tech Stack
+
+- **React**
+- **Context API** (State Management)
+- **LocalStorage** (Data Persistence)
