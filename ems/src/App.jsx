@@ -4,6 +4,7 @@ import Login from './Comp/auth/Login'
 import EmployeeDashboard from './Comp/Dashboard/EmployeeDashboard'
 import AdminDashboard from './Comp/Dashboard/AdminDashboard'
 import AuthContext, { AuthData } from './Context/AuthContext'
+import { toast } from 'react-toastify';
 
 function App() {
   const [loginuser, setLoginuser] = useState(null)
@@ -33,8 +34,10 @@ const handelLogin = (email, password) => {
         localStorage.setItem('logedInUser', JSON.stringify({ role: "employee",data: employee  }))
         setLoginuser(employee)
         setUser("employee")
+        toast.success("Login Sucessfull ")
       } else {
         alert("Invalid Credentials");
+        toast.error("Invalid Credentials")
        
       }
     }

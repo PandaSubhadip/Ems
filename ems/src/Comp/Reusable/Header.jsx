@@ -1,10 +1,12 @@
 import React, { useState, useEffect } from 'react';
+import { toast } from 'react-toastify';
 
 const Header = ({ data ,datas}) => {
   
 
   const logOutUser = () =>{
     localStorage.setItem("logedInUser"," ")
+    toast.success("Loged Out successful")
     
     datas(null);
     

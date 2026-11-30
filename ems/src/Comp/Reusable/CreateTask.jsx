@@ -1,6 +1,7 @@
 import React, { useContext, useState } from "react";
 import NewTask from "../TaskList/NewTask";
 import { AuthData } from "../../Context/AuthContext";
+import { toast } from "react-toastify";
 
 const CreateTask = () => {
  const [userdata,setUserdata] =  useContext (AuthData);
@@ -46,6 +47,7 @@ const handelSubmit = (e) => {
   });
   setUserdata({ ...userdata, employees: updatedEmployees });
   localStorage.setItem("employees", JSON.stringify(updatedEmployees));
+  toast.success("Asigend the work to your employee")
   console.log(updatedEmployees);
   setCategory("");
   setTaskDate("");
